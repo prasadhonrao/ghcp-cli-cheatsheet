@@ -2,12 +2,13 @@
   {
     "id": "add-dir",
     "title": "/add-dir",
-    "syntax": "/add-dir <PATH>",
+    "syntax": "/add-dir <PATH> [--save]",
     "description": "Add a directory to the allowed file access list so Copilot can read and modify files in it.",
     "analogy": "Like granting an app access to a specific folder — you stay in control of what Copilot can touch.",
     "examples": [
       "/add-dir ./src  # allow Copilot read/write access in src/",
       "/add-dir /tmp/scratch  # allow a scratch directory",
+      "/add-dir ./src --save  # remember this folder for future sessions in the repo",
       "/list-dirs  # see all currently allowed directories"
     ],
     "category": "configuration",
@@ -110,6 +111,18 @@
     "terminalDemo": "images/configuration/list-dirs.gif",
     "terminalVideo": "videos/configuration/list-dirs.mp4",
     "terminalCaptions": "videos/configuration/list-dirs.vtt"
+  },
+  {
+    "id": "remove-dir",
+    "title": "/remove-dir",
+    "syntax": "/remove-dir <PATH>",
+    "description": "Revoke Copilot's access to a directory, including folders saved for future sessions.",
+    "analogy": "Like revoking an app's folder permission — Copilot can no longer touch that directory.",
+    "examples": [
+      "/remove-dir ./src  # revoke access to src/",
+      "/list-dirs  # confirm which directories remain allowed"
+    ],
+    "category": "configuration"
   },
   {
     "id": "loop",

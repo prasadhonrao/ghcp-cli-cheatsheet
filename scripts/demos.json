@@ -581,6 +581,13 @@
       ]
     },
     {
+      "id": "remove-dir",
+      "category": "configuration",
+      "description": "Revoke access to a directory",
+      "command": "/remove-dir ./src",
+      "responseWait": 6
+    },
+    {
       "id": "list-dirs",
       "category": "configuration",
       "description": "List allowed directories",
